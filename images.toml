@@ -1,0 +1,125 @@
+# Every file of the releases. A new one needs only a row here and a run of the workflow Release.
+#   release  the tag: <system>-<version>
+#   name     the name of the file in the release, unique in this file
+#   source   where the unchanged file comes from
+#   sha512   checked before the upload
+
+[[file]]
+release = "freebsd-12.0"
+name = "FreeBSD-12.0-amd64-base.txz"
+source = "https://archive.freebsd.org/old-releases/amd64/12.0-RELEASE/base.txz"
+sha512 = "915e026c2b6be23d30f423efd9b7dae310b4e70a003142205204eb1eaa96ea186794ce469096dee202d6e9b5d64b65e25627d8df8bcf2fbc9036fb2e08bea6c3"
+
+[[file]]
+release = "freebsd-12.0"
+name = "FreeBSD-12.0-amd64-kernel.txz"
+source = "https://archive.freebsd.org/old-releases/amd64/12.0-RELEASE/kernel.txz"
+sha512 = "28b68c45be9ff92db02bbe78db06ce114dba59bca75687ebff45622fcf91017be4e1227cf5325c7ec45c162f6902871fb62b46b74bb70205cdf33249fe459ff0"
+
+[[file]]
+release = "freebsd-12.0"
+name = "FreeBSD-12.0-amd64-lib32.txz"
+source = "https://archive.freebsd.org/old-releases/amd64/12.0-RELEASE/lib32.txz"
+sha512 = "cbfe2e2bd0ddff7af360d6c48eb755a4c4154d48ff58d8500f80ef7ffe83e76d386245555904cbb5ae7a7dc0fd313940b0799d656025750f97770cb9d2c3e0e9"
+
+[[file]]
+release = "freebsd-12.0"
+name = "FreeBSD-12.0-arm64-base.txz"
+source = "https://archive.freebsd.org/old-releases/arm64/12.0-RELEASE/base.txz"
+sha512 = "f80e71ef2637948a3588313775ef8286adeca727e77175d40c6a4b8ee5b26648545db709a91fd8e157467d5a0d09664643754575eac1754ab218c86a647faa6b"
+
+[[file]]
+release = "freebsd-12.0"
+name = "FreeBSD-12.0-arm64-kernel.txz"
+source = "https://archive.freebsd.org/old-releases/arm64/12.0-RELEASE/kernel.txz"
+sha512 = "95757dfba83fa188305011751528bf860f5d1f03e5b8f5886a162eb2769f9294bcaa79484bf3f72867ed4b5d927c37e71d6eda6d2050ba1cbe567e9e97279fa6"
+
+[[file]]
+release = "freebsd-13.0"
+name = "FreeBSD-13.0-riscv64-base.txz"
+source = "https://archive.freebsd.org/old-releases/riscv/riscv64/13.0-RELEASE/base.txz"
+sha512 = "112d2dd9476da64eeb1fd2eecc3c2e414f302a3177a61d0a38c44fc2213419a98268ffbb8dbe28b77b95b12daace6ba6a55c167fc87e0c77270d2accacaec190"
+
+[[file]]
+release = "freebsd-13.0"
+name = "FreeBSD-13.0-riscv64-kernel.txz"
+source = "https://archive.freebsd.org/old-releases/riscv/riscv64/13.0-RELEASE/kernel.txz"
+sha512 = "42a61daee76d865b5f068c875d99277f225bedef2a826a548469e4878f80651bbc3f140e847feb8b2123fc9a23f2005b2733ce2bfdfc6e769e67c835504f34dd"
+
+[[file]]
+release = "freebsd-13.1"
+name = "FreeBSD-13.1-powerpc64-base.txz"
+source = "https://archive.freebsd.org/old-releases/powerpc/powerpc64/13.1-RELEASE/base.txz"
+sha512 = "48c80472a2b548eb7dca2bf1f0e9b2e4a08b38ebfc37ae2b65c20b66d84a1caec5d1ee2d8a9e46f7efaee4f37c1fa20e9b953390bb3157487d4019fedead1e9a"
+
+[[file]]
+release = "freebsd-13.1"
+name = "FreeBSD-13.1-powerpc64-kernel.txz"
+source = "https://archive.freebsd.org/old-releases/powerpc/powerpc64/13.1-RELEASE/kernel.txz"
+sha512 = "a947502c37c5f35e2a53ed519646c343e3441d3e1b46218f19877582f7880c85a4126b3c521264359822a94190ef1e500d5a4720a08b2d507179667e59f1141c"
+
+[[file]]
+release = "freebsd-13.1"
+name = "FreeBSD-13.1-powerpc64-lib32.txz"
+source = "https://archive.freebsd.org/old-releases/powerpc/powerpc64/13.1-RELEASE/lib32.txz"
+sha512 = "b757999172bce6693f3a30374d558e22413d077d70cbf0a3bfaa8b78c045a17e1bade6433f7ea03e39b69adcc44d4fe79c25cb73a63b5d824449ba9a8288aae4"
+
+[[file]]
+release = "freebsd-13.1"
+name = "FreeBSD-13.1-powerpc64le-base.txz"
+source = "https://archive.freebsd.org/old-releases/powerpc/powerpc64le/13.1-RELEASE/base.txz"
+sha512 = "eeaae03cfa7a1e24b699d0ff23a84d0c6438b94d3ad3ba6618dfc53172cea9332b28eb9d2989220c583a09d57c07f5b4be1fbecac5d5e9e928e06d1a0d78c4f2"
+
+[[file]]
+release = "freebsd-13.1"
+name = "FreeBSD-13.1-powerpc64le-kernel.txz"
+source = "https://archive.freebsd.org/old-releases/powerpc/powerpc64le/13.1-RELEASE/kernel.txz"
+sha512 = "7c062e4dde18d1afe22c0b70dda3f48dbdc539b1e2c86da85a7f7298a0d6ea45bfed437e2d0a91bf6ffa348106c9052f73fa4966e6634ecb3d8f1c1ab43426ba"
+
+[[file]]
+release = "netbsd-10.0"
+name = "NetBSD-10.0-evbarm-earmv6hf-base.tgz"
+source = "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-10.0/evbarm-earmv6hf/binary/sets/base.tgz"
+sha512 = "425deb76968199e85d1166a3c9de1dae1ef304f1e5b45966310bdf5dbb2a85bec8d4df92d5578442ba739837b22d548444eb069e4d71bcb0b435a992be8f697a"
+
+[[file]]
+release = "netbsd-10.0"
+name = "NetBSD-10.0-evbarm-earmv7hf-base.tgz"
+source = "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-10.0/evbarm-earmv7hf/binary/sets/base.tgz"
+sha512 = "80bdec65654b858fd04f08b69fc2e14e75d3db513ca1c20ec3d0a5cb94f0222cf27e4bcb2af68b7f04ec450074c912fa1d3d458351c53195d6573baa1bfd66d8"
+
+[[file]]
+release = "netbsd-9.0"
+name = "NetBSD-9.0-evbarm-earmv6hf-base.tgz"
+source = "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-9.0/evbarm-earmv6hf/binary/sets/base.tgz"
+sha512 = "80579a1cd70078dbbb2fd071fb3d8899ccb8733883c2bb6dee9ba793bb294286ff0cd8dd99f6a91a37b46b80e5fa3ada8b82383d284145ae6981cadf26b64225"
+
+[[file]]
+release = "netbsd-9.0"
+name = "NetBSD-9.0-evbarm-earmv7hf-base.tgz"
+source = "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-9.0/evbarm-earmv7hf/binary/sets/base.tgz"
+sha512 = "14db19e1ec56cb2f1c4b5c83782725a5edcdabce5c80ff9f019efed2e7783b1c235ef3b491c0a2e56d5d654cfb6b8e9994b87db051470223928769edf831552d"
+
+[[file]]
+release = "netbsd-9.0"
+name = "NetBSD-9.0-i386-base.tgz"
+source = "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-9.0/i386/binary/sets/base.tgz"
+sha512 = "d96ce6e4fcec2d10c48ff902c6a81b929a6ab4929f345f18bd961f97a50a4ce70cd293c021effc1db9228121e889f2217007e94ec6dd27bdabde90d26f597329"
+
+[[file]]
+release = "netbsd-9.0"
+name = "NetBSD-9.0-sparc64-base.tar.xz"
+source = "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-9.0/sparc64/binary/sets/base.tar.xz"
+sha512 = "d84738d6fd34ef836a3b8ae6f734ddb2b25671b1c2d9734e7c32a45ed67a1b1739a4665ab4210ad6500f630b9b0052bb5ca8b6561fbf8148300dc80988d01f47"
+
+[[file]]
+release = "netbsd-9.0"
+name = "NetBSD-9.0-sparc64-kern-GENERIC.UP.tar.xz"
+source = "https://archive.netbsd.org/pub/NetBSD-archive/NetBSD-9.0/sparc64/binary/sets/kern-GENERIC.UP.tar.xz"
+sha512 = "628c057c0f4943222bf947ed52ed45a3bd1e9adc86ab756d63f3ab85084cee3dbcd0ab634b391ae1844734d1b449fc5ede26702f995c09b04640a98f1172c9d6"
+
+[[file]]
+release = "omnios-r151044"
+name = "omnios-r151044.cloud.raw.zst"
+source = "https://downloads.omnios.org/media/r151044/omnios-r151044.cloud.raw.zst"
+sha512 = "90c53b74bf5e2a6095bbe4e65c5455755390f21387a863bd3734a673150076643b8a6b2377cb1bcf64187f20d022a755699dc0690eef3d77a282d8069aa5f342"

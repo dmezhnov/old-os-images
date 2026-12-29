@@ -1,0 +1,48 @@
+[tools]
+bun = "1.5.0"
+
+[tasks.test]
+description = "Run all tests: the scripts and the rows of images.toml"
+dir = "{{config_root}}"
+quiet = true
+shell = "bun -e"
+run = '''
+const p = Bun.spawn(["bun", "test"], { stdio: ["inherit", "inherit", "inherit"] });
+process.exit(await p.exited);
+'''
+
+[tasks.release]
+description = "Upload the files of images.toml that the releases of this repository lack; needs a login of gh"
+dir = "{{config_root}}"
+usage = '''
+flag "--mirror <url>" help="Take each file from <url>/<name> instead of its source"
+'''
+quiet = true
+shell = "bun -e"
+run = '''
+const { fetchImage, getNotes, readImages, run } = await import(`${process.cwd()}/scripts/lib.bun.ts`);
+const { mkdtemp } = await import("node:fs/promises"); // Bun has no function for temporary directories
+const mirror = Bun.env.usage_mirror;
+const existing = new Set(JSON.parse(await run(["gh", "release", "list", "--limit", "1000", "--json", "tagName"])).map((r) => r.tagName));
+
+for (const [release, images] of readImages(await Bun.file("images.toml").text())) {
+  const notes = getNotes(images);
+
+  if (existing.has(release)) await run(["gh", "release", "edit", release, "--notes", notes]);
+  else await run(["gh", "release", "create", release, "--title", release, "--notes", notes, "--latest=false"]);
+
+  const { assets } = JSON.parse(await run(["gh", "release", "view", release, "--json", "assets"]));
+  const uploaded = new Set(assets.map((a) => a.name));
+
+  for (const image of images) {
+    if (uploaded.has(image.name)) { console.log(`${release}: has ${image.name}`); continue; }
+
+    const dir = await mkdtemp(`${Bun.env.RUNNER_TEMP ?? Bun.env.TMPDIR ?? "/tmp"}/image-`);
+    try {
+      const path = await fetchImage(image, mirror ? `${mirror}/${image.name}` : image.source, dir);
+      await run(["gh", "release", "upload", release, path]);
+      console.log(`${release}: uploaded ${image.name}`);
+    } finally { await run(["rm", "-rf", dir]); }
+  }
+}
+'''
